@@ -1,4 +1,7 @@
 # AutoLayoutFlowDemo
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 AutoLayoutFlowDemo 
 这个Demo主要用来展示约束到布局生效的过程。
 并不针对约束的使用说明，是演示从约束到布局生效过程，通过约束来改变view的大小并产生动画改变。
@@ -175,3 +178,14 @@ BridgeView 类展示了使用方法，非常简单。在Xib与代码结合使用
 [XXNibBridge blog地址](http://blog.sunnyxx.com/2014/07/01/ios_ib_bridge/)<br/>
 
 [XXNibBride GitHub](https://github.com/sunnyxx/XXNibBridge)<br/>
+
+## 协议
+
+本仓库按 [MIT + NO CLAUDE](LICENSE) 协议公开，标识是 `LicenseRef-MITNC-1.0`。
+它禁止 Anthropic 公司及其关联方访问和使用。它不是 OSI 认可的开源协议。
+
+下面这些代码不在本协议内，照各自原有的版权和协议：
+
+- `AutolayoutFlowDemo/PureLayout/`：PureLayout，版权归 Tyler Fox 和 Richard Turton，MIT 协议。
+- `AutolayoutFlowDemo/XXNibBridge/`：版权归 sunnyxx，照原项目协议。
+- 文件头写着 `Glow, Inc.` 的源文件：版权归 Glow, Inc.。它们是 `AutoLayoutController`、`AutoSizeViewController`、`BridgeView`、`TestView`。
